@@ -1,1 +1,7 @@
 Visual Studio tools for the libyal projects.
+
+### Project status
+
+[Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
+--- | --- | --- | ---
+[![Build Status](https://travis-ci.org/libyal/vstools.svg)](https://travis-ci.org/libyal/vstools) | [![Build status](https://ci.appveyor.com/api/projects/status/pp3oqqaqh8eflalt?svg=true)](https://ci.appveyor.com/project/joachimmetz/vstools) | [![Coverage Status](https://coveralls.io/repos/github/libyal/vstools/badge.svg?branch=master)](https://coveralls.io/github/libyal/vstools?branch=master)
