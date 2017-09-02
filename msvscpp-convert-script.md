@@ -1,15 +1,15 @@
 msvscpp-convert.py is a Python script to convert Visual Studio solution and project files.
 
-# Running the script
+## Running the script
 
-## Generating Visual Studio solution and project files from autotools configurations
+### Generating Visual Studio solution and project files from autotools configurations
 
 To run:
 ```
 PYTHONPATH=. python scripts/msvscpp-convert.py --output-format 2008 .
 ```
 
-## Converting Visual Studio solution and project files to a different version
+### Converting Visual Studio solution and project files to a different version
 
 To run:
 ```
