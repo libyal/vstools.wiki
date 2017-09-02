@@ -5,7 +5,7 @@ The libyal projects use the Visual Studio tools for:
 
 How to use:
 
-* scripts/msvscpp-convert.py
+* [scripts/msvscpp-convert.py](https://github.com/libyal/vstools/wiki/msvscpp-convert-script)
 
 ### Project status
 
