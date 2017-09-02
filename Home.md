@@ -1,4 +1,11 @@
-Visual Studio tools for the libyal projects.
+The libyal projects use the Visual Studio tools for:
+
+* generating Visual Studio solution and project files from the autotools configurations
+* converting Visual Studio solution and project files to different versions of Visual Studio for testing on AppVeyor
+
+How to use:
+
+* scripts/msvscpp-convert.py
 
 ### Project status
 
