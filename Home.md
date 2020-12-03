@@ -11,6 +11,6 @@ How to use:
 
 ### Project status
 
-[Travis-CI](https://travis-ci.com/) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
+[Github Actions](https://github.com/libyal/vstools/actions) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
 --- | --- | ---
-[![Build Status](https://travis-ci.com/libyal/vstools.svg)](https://travis-ci.com/libyal/vstools) | [![Build status](https://ci.appveyor.com/api/projects/status/pp3oqqaqh8eflalt?svg=true)](https://ci.appveyor.com/project/joachimmetz/vstools) | [![Coverage Status](https://coveralls.io/repos/github/libyal/vstools/badge.svg?branch=master)](https://coveralls.io/github/libyal/vstools?branch=master)
+![test_docker](https://github.com/libyal/vstools/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/pp3oqqaqh8eflalt?svg=true)](https://ci.appveyor.com/project/joachimmetz/vstools) | [![Coverage Status](https://coveralls.io/repos/github/libyal/vstools/badge.svg?branch=master)](https://coveralls.io/github/libyal/vstools?branch=master)
