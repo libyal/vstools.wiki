@@ -11,6 +11,6 @@ How to use:
 
 ### Project status
 
-Status | [Codecov](https://codecov.io/)(https://pypi.python.org/pypi)
+Status | [Codecov](https://codecov.io/)
 --- | --- 
 ![test_tox](https://github.com/libyal/vstools/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/libyal/vstools/branch/main/graph/badge.svg)](https://codecov.io/gh/libyal/vstools)
