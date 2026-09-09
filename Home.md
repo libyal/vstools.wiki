@@ -11,6 +11,6 @@ How to use:
 
 ### Project status
 
-[Github Actions](https://github.com/libyal/vstools/actions) | [AppVeyor](https://ci.appveyor.com) | [Coveralls](https://coveralls.io/)
---- | --- | ---
-![test_docker](https://github.com/libyal/vstools/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/pp3oqqaqh8eflalt?svg=true)](https://ci.appveyor.com/project/joachimmetz/vstools) | [![Coverage Status](https://coveralls.io/repos/github/libyal/vstools/badge.svg?branch=master)](https://coveralls.io/github/libyal/vstools?branch=master)
+Status | [Codecov](https://codecov.io/)(https://pypi.python.org/pypi)
+--- | --- 
+![test_tox](https://github.com/libyal/vstools/workflows/test_tox/badge.svg) | [![codecov](https://codecov.io/gh/libyal/vstools/branch/main/graph/badge.svg)](https://codecov.io/gh/libyal/vstools)
